@@ -83,6 +83,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2180-count-integers-with-even-digit-sum](https://github.com/YogananthJ/Leetcode-Prob/tree/master/2180-count-integers-with-even-digit-sum) |
 | [2383-add-two-integers](https://github.com/YogananthJ/Leetcode-Prob/tree/master/2383-add-two-integers) |
 | [2409-count-days-spent-together](https://github.com/YogananthJ/Leetcode-Prob/tree/master/2409-count-days-spent-together) |
+| [2427-number-of-common-factors](https://github.com/YogananthJ/Leetcode-Prob/tree/master/2427-number-of-common-factors) |
 | [2485-find-the-pivot-integer](https://github.com/YogananthJ/Leetcode-Prob/tree/master/2485-find-the-pivot-integer) |
 | [2535-difference-between-element-sum-and-digit-sum-of-an-array](https://github.com/YogananthJ/Leetcode-Prob/tree/master/2535-difference-between-element-sum-and-digit-sum-of-an-array) |
 | [2652-sum-multiples](https://github.com/YogananthJ/Leetcode-Prob/tree/master/2652-sum-multiples) |
@@ -654,12 +655,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0258-add-digits](https://github.com/YogananthJ/Leetcode-Prob/tree/master/0258-add-digits) |
+| [2427-number-of-common-factors](https://github.com/YogananthJ/Leetcode-Prob/tree/master/2427-number-of-common-factors) |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/YogananthJ/Leetcode-Prob/tree/master/3658-gcd-of-odd-and-even-sums) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/YogananthJ/Leetcode-Prob/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 ## Enumeration
 |  |
 | ------- |
 | [2259-remove-digit-from-number-to-maximize-result](https://github.com/YogananthJ/Leetcode-Prob/tree/master/2259-remove-digit-from-number-to-maximize-result) |
+| [2427-number-of-common-factors](https://github.com/YogananthJ/Leetcode-Prob/tree/master/2427-number-of-common-factors) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/YogananthJ/Leetcode-Prob/tree/master/2778-sum-of-squares-of-special-elements) |
 | [3827-count-monobit-integers](https://github.com/YogananthJ/Leetcode-Prob/tree/master/3827-count-monobit-integers) |
 | [3886-sum-of-sortable-integers](https://github.com/YogananthJ/Leetcode-Prob/tree/master/3886-sum-of-sortable-integers) |
@@ -739,4 +742,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3024-type-of-triangle](https://github.com/YogananthJ/Leetcode-Prob/tree/master/3024-type-of-triangle) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [2427-number-of-common-factors](https://github.com/YogananthJ/Leetcode-Prob/tree/master/2427-number-of-common-factors) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [2427-number-of-common-factors](https://github.com/YogananthJ/Leetcode-Prob/tree/master/2427-number-of-common-factors) |
 <!---LeetCode Topics End-->
