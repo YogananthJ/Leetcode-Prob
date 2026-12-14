@@ -3,11 +3,12 @@
  * @return {Function} counter
  */
 var createCounter = function(n) {
-    var a = n;
+    
     return function() {
-     
+        
+        var b = n;
         n+=1;
-        return n-1;
+        return b;
     };
 };
 
