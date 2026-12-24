@@ -237,6 +237,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2243-calculate-digit-sum-of-a-string](https://github.com/YogananthJ/Leetcode-Prob/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2259-remove-digit-from-number-to-maximize-result](https://github.com/YogananthJ/Leetcode-Prob/tree/master/2259-remove-digit-from-number-to-maximize-result) |
 | [2278-percentage-of-letter-in-string](https://github.com/YogananthJ/Leetcode-Prob/tree/master/2278-percentage-of-letter-in-string) |
+| [2315-count-asterisks](https://github.com/YogananthJ/Leetcode-Prob/tree/master/2315-count-asterisks) |
 | [2409-count-days-spent-together](https://github.com/YogananthJ/Leetcode-Prob/tree/master/2409-count-days-spent-together) |
 | [2418-sort-the-people](https://github.com/YogananthJ/Leetcode-Prob/tree/master/2418-sort-the-people) |
 | [2506-count-pairs-of-similar-strings](https://github.com/YogananthJ/Leetcode-Prob/tree/master/2506-count-pairs-of-similar-strings) |
