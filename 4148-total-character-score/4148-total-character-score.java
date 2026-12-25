@@ -18,13 +18,13 @@ class Solution {
                     if (freq > limits[j]) {
                         int a = freq - limits[j];
                         c+=freq-a;
-                    } else if (freq < limits[j] || freq == limits[j]) {
+                    } else {
                         c += freq;
                     }
                 }
             }
         }
-        System.out.println(c);
+       
         return c;
     }
 }
