@@ -15,12 +15,7 @@ class Solution {
 
                     int freq = map.get(keys.get(i));
 
-                    if (freq > limits[j]) {
-                        int a = freq - limits[j];
-                        c+=freq-a;
-                    } else {
-                        c += freq;
-                    }
+                    c+=Math.min(freq,limits[j]);
                 }
             }
         }
